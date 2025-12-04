@@ -77,10 +77,11 @@
                     <button type="submit" name="accion" value="editar">Editar</button>
                 </form>
 
-                <a href="${pageContext.request.contextPath}/ComprobanteServlet?accion=eliminar&id=<%I= c.getdComprobante() %>"
-                   onclick="return confirm('¿Seguro que deseas borrar este comprobante?');">
-                    Borrar
-                </a>
+                <a href="${pageContext.request.contextPath}/ComprobanteServlet?accion=eliminar&id=<%= c.getIdComprobante() %>"
+   onclick="return confirm('¿Seguro que deseas borrar este comprobante?');">
+    Eliminar
+</a>
+
             </td>
         </tr>
     <%
